@@ -2,7 +2,7 @@
 set -euo pipefail
 
 GITHUB_APP_URL="https://github.com/apps/directed-ai/installations/new"
-SLACK_APP_URL="https://directed-ai.slack.com/marketplace/A0BGCKW4UFL-shannon?utm_source=in-prod&utm_medium=inprod-link_app_directory-channel_settings-click"
+SLACK_APP_URL="https://slack.com/oauth/v2/authorize?client_id=8387597429251.11556676164530&scope=app_mentions:read,assistant:write,channels:history,channels:read,chat:write,groups:history,groups:read,im:history,im:read,im:write,mpim:history,mpim:read,users:read,users:read.email&user_scope=chat:write"
 INTEGRATIONS_URL="https://hub.directed.ai/sessions/integrations"
 
 cd "$(dirname "$0")"
